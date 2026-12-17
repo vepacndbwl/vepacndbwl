@@ -1,49 +1,15 @@
-
 # Vepacndbwl
 
-### Discover Your Natural Beauty.
+Discover Your Natural Beauty.
 
-## About Us
+Vepacndbwl is a developing beauty and personal care brand inspired by confidence, elegance and individual expression.
 
-Vepacndbwl is a developing beauty and personal care brand inspired by confidence, elegance, and individual expression.
+## Website
+A responsive static catalog of skincare, facial care, makeup and cosmetics, haircare, body care, fragrances and beauty accessories. The website includes search, category filters, favorites saved locally in the browser, and category details.
 
-Our goal is to provide a thoughtfully presented collection of beauty products and accessories that complement everyday personal care routines.
+Images are original AI-generated illustrations of product concepts. No actual formulations, performance claims, ingredients, inventory, price, orders or payment processing are represented.
 
-## Beauty Collections
+## GitHub Pages
+Extract the ZIP and upload its contents to the root of vepacndbwl.github.io. In Settings > Pages select Deploy from a branch, main, /(root), then Save. Keep index.html in the root and preserve the assets directory.
 
-- Skincare
-- Facial care
-- Makeup and cosmetics
-- Haircare
-- Body care
-- Fragrances
-- Beauty accessories
-
-## Our Mission
-
-To inspire confidence and self-expression through beauty, personal care, and a refined shopping experience.
-
-## Our Vision
-
-To become a recognized beauty brand distinguished by professionalism, quality, innovation, and customer satisfaction.
-
-## Our Values
-
-- Confidence
-- Elegance
-- Integrity
-- Quality
-- Inclusivity
-- Professionalism
-
-## Official Website
-
-https://vepacndbwl.github.io/
-
-## About This Repository
-
-This repository contains the official website project for Vepacndbwl, designed to showcase beauty collections and provide information about the brand.
-
-## Copyright
-
-© 2026 Vepacndbwl. All rights reserved.
+© 2026 Vepacndbwl.
